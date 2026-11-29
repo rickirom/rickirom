@@ -42,44 +42,40 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Sat 28 Nov 2026</h4>
+<h4>Check the latest news from: Sun 29 Nov 2026</h4>
 <ol>
 <li>
-    <a href=https://github.com/p-e-w/heretic/issues/601 target="_blank">
-        Farewell |
+    <a href=https://github.com/google-antigravity/antigravity-cli/issues/1890 target="_blank">
+        Google Antigravity ACP using "custom-agent" consumes 4x quota per token |
     </a>
-    By: nolist_policy
+    By: bloopernova
 </li>
 
 <li>
-    <a href=https://xinyadu.github.io/blog/claude-code-sabotage.html target="_blank">
-        Claude Code sabotage: preliminary benchmarking |
+    <a href=https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/ target="_blank">
+        Disk Utility needs loving care and attention |
     </a>
-    By: abedelez
+    By: zdw
 </li>
 
 <li>
-    <a href=https://scriptor-pro.github.io/luciole-mono/ target="_blank">
-        Show HN: Luciole Mono – terminal font designed for legibility |
+    <a href=https://github.com/abedegno/borland-reborn target="_blank">
+        Borland's DOS compilers, rebuilt from their own binaries |
     </a>
-    By: BaudouinVH
-</li>
-
-<p>
-Text: TLDR : Atkinson Hyperlegible Mono alternative<p>Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr)<p>Please tell me what you think - thanks in advance </br>
-</p>
-
-<li>
-    <a href=https://unkernel.dev target="_blank">
-        Unkernel: Real Linux kernel, compiled to WebAssembly |
-    </a>
-    By: nreece
+    By: frostbyte7
 </li>
 
 <li>
-    <a href=https://malspark.com/blog/malicious-gguf-models-hugging-face/ target="_blank">
-        GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims |
+    <a href=https://arxiv.org/abs/2609.37693 target="_blank">
+        FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have |
     </a>
-    By: homarp
+    By: peter_d_sherman
+</li>
+
+<li>
+    <a href=https://www.attentionshoppers.net/ target="_blank">
+        Attention Kmart shoppers – music played over the store PA |
+    </a>
+    By: ChrisArchitect
 </li>
 </ol>
