@@ -42,40 +42,40 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Sun 29 Nov 2026</h4>
+<h4>Check the latest news from: Mon 30 Nov 2026</h4>
 <ol>
 <li>
-    <a href=https://github.com/google-antigravity/antigravity-cli/issues/1890 target="_blank">
-        Google Antigravity ACP using "custom-agent" consumes 4x quota per token |
+    <a href=https://weights-as-code.pages.dev/ target="_blank">
+        I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes) |
     </a>
-    By: bloopernova
+    By: umjunsik132
 </li>
 
 <li>
-    <a href=https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/ target="_blank">
-        Disk Utility needs loving care and attention |
+    <a href=https://github.com/QuixiAI/nvdriver target="_blank">
+        Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs |
     </a>
-    By: zdw
+    By: rreyes1979
 </li>
 
 <li>
-    <a href=https://github.com/abedegno/borland-reborn target="_blank">
-        Borland's DOS compilers, rebuilt from their own binaries |
+    <a href=https://rtfeldman.com/roc-0.1.0 target="_blank">
+        Roc version 0.1.0, eight years in the making |
     </a>
-    By: frostbyte7
+    By: DrDeadCrash
 </li>
 
 <li>
-    <a href=https://arxiv.org/abs/2609.37693 target="_blank">
-        FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have |
+    <a href=https://www.cdn77.com/blog/debugging-nginx-linux-contribution target="_blank">
+        Uncovering Hidden TCP Throttling in the Linux Kernel |
     </a>
-    By: peter_d_sherman
+    By: josefinaspidlen
 </li>
 
 <li>
-    <a href=https://www.attentionshoppers.net/ target="_blank">
-        Attention Kmart shoppers – music played over the store PA |
+    <a href=https://ncase.me/alexnot-paper/AlexNot2026.pdf target="_blank">
+        AlexNot is a pure-symbolic ARC-AGI-1/2 solver |
     </a>
-    By: ChrisArchitect
+    By: Eamarvac
 </li>
 </ol>
