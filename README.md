@@ -42,48 +42,40 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Tue 01 Dec 2026</h4>
+<h4>Check the latest news from: Thu 03 Dec 2026</h4>
 <ol>
 <li>
-    <a href=https://www.aboutamazon.com/amazon-ergo target="_blank">
-        Amazon Ergo: A fast, cost-effective open-weights model |
+    <a href=https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ target="_blank">
+        NSA advises immediate transition to post-quantum cryptography |
     </a>
-    By: mtw14
-</li>
-
-<p>
-Text: <a href="https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust&#x2F;" rel="nofollow">https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-...</a><p><a href="https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo" rel="nofollow">https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo</a>, <a href="https:&#x2F;&#x2F;huggingface.co&#x2F;collections&#x2F;Amazon-FMR&#x2F;amazon-ergo" rel="nofollow">https:&#x2F;&#x2F;huggingface.co&#x2F;collections&#x2F;Amazon-FMR&#x2F;amazon-ergo</a> </br>
-</p>
-
-<li>
-    <a href=https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676 target="_blank">
-        Warren Buffett has died |
-    </a>
-    By: mrkn1
-</li>
-
-<p>
-Text: <a href="https:&#x2F;&#x2F;berkshirehathaway.com&#x2F;dec0126.pdf" rel="nofollow">https:&#x2F;&#x2F;berkshirehathaway.com&#x2F;dec0126.pdf</a> </br>
-</p>
-
-<li>
-    <a href=https://adventofcode.com/ target="_blank">
-        Advent of Code 2026 |
-    </a>
-    By: saisundar
+    By: intunderflow
 </li>
 
 <li>
-    <a href=https://atproto.com/blog/the-spaces-public-beta-is-now-live target="_blank">
-        ATProto's private data protocol is now in beta |
+    <a href=https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html target="_blank">
+        Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth |
     </a>
-    By: pfraze
+    By: cpach
 </li>
 
 <li>
-    <a href=https://astral.sh/blog/ty-1.0 target="_blank">
-        Ty 1.0: Fast Python type checker and language server |
+    <a href=https://words.filippo.io/nsa-advisory/ target="_blank">
+        What to Make of the NSA Advisory |
     </a>
-    By: burntsushi
+    By: jvdheyden
+</li>
+
+<li>
+    <a href=https://riddle.press/the-e-ink-computing-challenge/ target="_blank">
+        The E-ink Computing Challenge |
+    </a>
+    By: wilabroard
+</li>
+
+<li>
+    <a href=https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ target="_blank">
+        Agent Harnesses Need Their eBPF |
+    </a>
+    By: ronyw7
 </li>
 </ol>
