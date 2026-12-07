@@ -42,44 +42,40 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Sun 06 Dec 2026</h4>
+<h4>Check the latest news from: Mon 07 Dec 2026</h4>
 <ol>
 <li>
-    <a href=https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 target="_blank">
-        OpenSSH adds support for composite ML-DSA 87 / ECDSA p384 |
+    <a href=https://www.materia-ui.com/ target="_blank">
+        Materia-UI: A Final Fantasy VII UI component library |
     </a>
-    By: weeha
+    By: harmoni-pet
 </li>
 
 <li>
-    <a href=https://matthewleighton.substack.com/p/how-hot-are-mitochondria target="_blank">
-        How Hot Are Mitochondria? |
+    <a href=https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ target="_blank">
+        RCE Exploit in TeamViewer |
     </a>
-    By: mleighton
+    By: gaybees
 </li>
 
 <li>
-    <a href=https://microsoft.ai/news/mai-transcribe-2-5/ target="_blank">
-        MAI Transcribe 2.5: The new frontier of speech recognition |
+    <a href=https://takeitapart.app/ target="_blank">
+        Bento: Take Software Apart |
     </a>
-    By: gmays
+    By: auraham
 </li>
 
 <li>
-    <a href=https://www.anthropic.com/news/joint-statement-cryptography target="_blank">
-        Joint statement from Anthropic and OpenAI on recent advances in cryptography |
+    <a href=https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ target="_blank">
+        Lawmakers Probe Data Security at ID Verification Firms |
     </a>
-    By: aghuang
+    By: Bender
 </li>
 
-<p>
-Text: <a href="https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;" rel="nofollow">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a> </br>
-</p>
-
 <li>
-    <a href=https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m target="_blank">
-        Intel confirms Hyper-Threading flaw in several CPUs |
+    <a href=https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/ target="_blank">
+        If you use Tokio, you should override the default allocator |
     </a>
-    By: lucamark
+    By: rusbus
 </li>
 </ol>
