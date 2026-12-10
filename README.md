@@ -42,40 +42,40 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Wed 09 Dec 2026</h4>
+<h4>Check the latest news from: Thu 10 Dec 2026</h4>
 <ol>
 <li>
-    <a href=https://weightspacelabs.ai/theta/ target="_blank">
-        Theta. The first foundation model of neural networks |
+    <a href=https://maccus.fr/en/deepseek-ipo-250-billion/ target="_blank">
+        DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO |
     </a>
-    By: goatley
+    By: theanonymousone
 </li>
 
 <li>
-    <a href=https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/ target="_blank">
-        Solitaire shows ads on Windows 11, charges $19.99 a year to remove them |
+    <a href=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/ target="_blank">
+        Gemini Transcribe 1 |
     </a>
-    By: pierreneter
+    By: acossta
 </li>
 
 <li>
-    <a href=https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844 target="_blank">
-        HashiCorp has identified unauthorized access to HCP Terraform |
+    <a href=https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf target="_blank">
+        The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf] |
     </a>
-    By: jbrunclik
+    By: u1hcw9nx
 </li>
 
 <li>
-    <a href=https://soghoian.net/blog/internet-needs-new-locks/ target="_blank">
-        The Internet Needs New Locks. Don't Let NSA Pick Them (Christopher Soghoian) |
+    <a href=https://nickalexander.org/attention-really-is-all-you-need.html target="_blank">
+        Attention (Really) Is All You Need |
     </a>
-    By: charlieok
+    By: nick007
 </li>
 
 <li>
-    <a href=https://www.bbc.com/news/articles/cmg46px4gee7o target="_blank">
-        Anthropic tries to block Claude from being used to crack security systems |
+    <a href=https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ target="_blank">
+        GitLab Pushes a Prompt Injection to Every Instance |
     </a>
-    By: geox
+    By: gwehrli
 </li>
 </ol>
