@@ -42,44 +42,40 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Fri 11 Dec 2026</h4>
+<h4>Check the latest news from: Sat 12 Dec 2026</h4>
 <ol>
 <li>
-    <a href=https://openai.com/index/introducing-gpt-6-3-astra/ target="_blank">
-        GPT-6.3 Astra |
+    <a href=https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf target="_blank">
+        The abc conjecture [pdf] |
     </a>
-    By: sfkgtbor
-</li>
-
-<p>
-Text: <a href="https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418" rel="nofollow">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a> </br>
-</p>
-
-<li>
-    <a href=https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/ target="_blank">
-        MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead |
-    </a>
-    By: g-b-r
+    By: asdfologist
 </li>
 
 <li>
-    <a href=https://jank-lang.org/blog/2026-12-11-clojurenative/ target="_blank">
-        Jank is being renamed to ClojureNative |
+    <a href=https://github.com/McFredward/TableTop-Beamer target="_blank">
+        TableTop-Beamer: Atmospheric projection mapping for tabletop board games |
     </a>
-    By: sourdecor
+    By: coconutrandom
 </li>
 
 <li>
-    <a href=https://github.com/charmbracelet/crush/releases/tag/v1.0.0 target="_blank">
-        Crush v1.0.0 |
+    <a href=https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks target="_blank">
+        Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks |
     </a>
-    By: andreynering
+    By: iamnothere
 </li>
 
 <li>
-    <a href=https://arxiv.org/abs/2509.24372 target="_blank">
-        Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning |
+    <a href=https://www.openwall.com/lists/oss-security/2026/12/12/5 target="_blank">
+        MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more |
     </a>
-    By: mrkn1
+    By: throwaway887228
+</li>
+
+<li>
+    <a href=https://www.danshapiro.com/blog/2026/12/search-smuggling/ target="_blank">
+        Search smuggling: AI rigs its research to prove its point |
+    </a>
+    By: LatentFox
 </li>
 </ol>
