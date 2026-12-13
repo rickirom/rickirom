@@ -42,40 +42,40 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Sat 12 Dec 2026</h4>
+<h4>Check the latest news from: Sun 13 Dec 2026</h4>
 <ol>
 <li>
-    <a href=https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf target="_blank">
-        The abc conjecture [pdf] |
+    <a href=https://www.sid.ai/research/llm-output-vs-human-text target="_blank">
+        AI is writing the equivalent of the public internet every 15 days |
     </a>
-    By: asdfologist
+    By: theanonymousone
 </li>
 
 <li>
-    <a href=https://github.com/McFredward/TableTop-Beamer target="_blank">
-        TableTop-Beamer: Atmospheric projection mapping for tabletop board games |
+    <a href=https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/ target="_blank">
+        Google Fi adds Verizon as a second 5G network |
     </a>
-    By: coconutrandom
+    By: pcvetkovski
 </li>
 
 <li>
-    <a href=https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks target="_blank">
-        Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks |
+    <a href=https://iforgot.apple.com/ target="_blank">
+        Apple's password reset is offline with error 503 |
     </a>
-    By: iamnothere
+    By: sandebert
 </li>
 
 <li>
-    <a href=https://www.openwall.com/lists/oss-security/2026/12/12/5 target="_blank">
-        MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more |
+    <a href=https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ target="_blank">
+        I turned my hometown into a 144 km² open world by talking to an old Echo Dot |
     </a>
-    By: throwaway887228
+    By: kotrys_bartas
 </li>
 
 <li>
-    <a href=https://www.danshapiro.com/blog/2026/12/search-smuggling/ target="_blank">
-        Search smuggling: AI rigs its research to prove its point |
+    <a href=https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth target="_blank">
+        Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth |
     </a>
-    By: LatentFox
+    By: leephillips
 </li>
 </ol>
