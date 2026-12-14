@@ -42,40 +42,40 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Sun 13 Dec 2026</h4>
+<h4>Check the latest news from: Mon 14 Dec 2026</h4>
 <ol>
 <li>
-    <a href=https://www.sid.ai/research/llm-output-vs-human-text target="_blank">
-        AI is writing the equivalent of the public internet every 15 days |
+    <a href=https://openai.com/index/meet-skydive/ target="_blank">
+        Skydive |
     </a>
-    By: theanonymousone
+    By: amima
 </li>
 
 <li>
-    <a href=https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/ target="_blank">
-        Google Fi adds Verizon as a second 5G network |
+    <a href=https://api-docs.deepseek.com/zh-cn/updates/ target="_blank">
+        DeepSeek-v4.1-Flash-1214 |
     </a>
-    By: pcvetkovski
+    By: dares2573
 </li>
 
 <li>
-    <a href=https://iforgot.apple.com/ target="_blank">
-        Apple's password reset is offline with error 503 |
+    <a href=https://github.com/ds-kimi/keytremor target="_blank">
+        MacBook can feel what you type: read keystrokes from the built-in motion sensor |
     </a>
-    By: sandebert
+    By: daRealDodo
 </li>
 
 <li>
-    <a href=https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ target="_blank">
-        I turned my hometown into a 144 km² open world by talking to an old Echo Dot |
+    <a href=https://ethanmarcotte.com/wrote/no-home/ target="_blank">
+        No home |
     </a>
-    By: kotrys_bartas
+    By: mikhael
 </li>
 
 <li>
-    <a href=https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth target="_blank">
-        Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth |
+    <a href=https://gemini.google/overview/agent/ target="_blank">
+        Gemini Agent |
     </a>
-    By: leephillips
+    By: asdfologist
 </li>
 </ol>
