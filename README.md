@@ -42,40 +42,40 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Mon 14 Dec 2026</h4>
+<h4>Check the latest news from: Wed 16 Dec 2026</h4>
 <ol>
 <li>
-    <a href=https://openai.com/index/meet-skydive/ target="_blank">
-        Skydive |
+    <a href=https://github.com/lostfnm/hotd0g target="_blank">
+        Researcher releases iOS zero-day after no response from Apple |
     </a>
-    By: amima
+    By: edent
 </li>
 
 <li>
-    <a href=https://api-docs.deepseek.com/zh-cn/updates/ target="_blank">
-        DeepSeek-v4.1-Flash-1214 |
+    <a href=https://openintelligence.foundation/protect-open-models/ target="_blank">
+        Protect Open Models. Protect Free Speech. Protect American Innovation |
     </a>
-    By: dares2573
+    By: blueSky1989
 </li>
 
 <li>
-    <a href=https://github.com/ds-kimi/keytremor target="_blank">
-        MacBook can feel what you type: read keystrokes from the built-in motion sensor |
+    <a href=https://www.health100.com/phr_privacy_policy target="_blank">
+        CVS's Mandatory Prescription App Trains AI/sells ads based on your health info |
     </a>
-    By: daRealDodo
+    By: sklargh
 </li>
 
 <li>
-    <a href=https://ethanmarcotte.com/wrote/no-home/ target="_blank">
-        No home |
+    <a href=https://blog.comma.ai/openpilot1.0/ target="_blank">
+        OpenPilot 1.0 |
     </a>
-    By: mikhael
+    By: aghuang
 </li>
 
 <li>
-    <a href=https://gemini.google/overview/agent/ target="_blank">
-        Gemini Agent |
+    <a href=https://www.youtube.com/watch?v=1Lka-hNXP74 target="_blank">
+        Rtings discovers TV firmware mentioning their name, used to cheat during testing [video] |
     </a>
-    By: asdfologist
+    By: zdw
 </li>
 </ol>
