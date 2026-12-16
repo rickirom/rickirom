@@ -45,37 +45,37 @@ How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 <h4>Check the latest news from: Wed 16 Dec 2026</h4>
 <ol>
 <li>
-    <a href=https://github.com/lostfnm/hotd0g target="_blank">
-        Researcher releases iOS zero-day after no response from Apple |
+    <a href=https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ target="_blank">
+        Micron and Apple expand partnership with American-made memory |
     </a>
-    By: edent
+    By: frizlab
 </li>
 
 <li>
-    <a href=https://openintelligence.foundation/protect-open-models/ target="_blank">
-        Protect Open Models. Protect Free Speech. Protect American Innovation |
+    <a href=https://arxiv.org/abs/2612.23815 target="_blank">
+        Decoupling the Unix Dynamic Linker from the C Library |
     </a>
-    By: blueSky1989
+    By: mfrw
 </li>
 
 <li>
-    <a href=https://www.health100.com/phr_privacy_policy target="_blank">
-        CVS's Mandatory Prescription App Trains AI/sells ads based on your health info |
+    <a href=https://blog.ui.com/article/introducing-unifi-remote target="_blank">
+        Ubiquiti Introduces UniFi Remote and Hardware KVM |
     </a>
-    By: sklargh
+    By: reimertz
 </li>
 
 <li>
-    <a href=https://blog.comma.ai/openpilot1.0/ target="_blank">
-        OpenPilot 1.0 |
+    <a href=https://github.com/saadkamal/opensky target="_blank">
+        Opensky – The best open-source alternative to OpenAI Skydive |
     </a>
-    By: aghuang
+    By: alfanick
 </li>
 
 <li>
-    <a href=https://www.youtube.com/watch?v=1Lka-hNXP74 target="_blank">
-        Rtings discovers TV firmware mentioning their name, used to cheat during testing [video] |
+    <a href=https://cloud-lab-lovis.vercel.app target="_blank">
+        Volumetric clouds in WebGL 2, rendered in real time in the browser |
     </a>
-    By: zdw
+    By: Ericuka
 </li>
 </ol>
