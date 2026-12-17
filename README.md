@@ -42,40 +42,34 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Wed 16 Dec 2026</h4>
+<h4>Check the latest news from: Thu 17 Dec 2026</h4>
 <ol>
+<p>
+Text: According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.<p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.<p>The bill was opposed by all opposing parties in Canada’s legislature.<p><a href="https:&#x2F;&#x2F;ccla.org&#x2F;take-action&#x2F;civil-liberties-alerts&#x2F;bill-c-22-lawful-access-threatens-your-privacy-and-security&#x2F;" rel="nofollow">https:&#x2F;&#x2F;ccla.org&#x2F;take-action&#x2F;civil-liberties-alerts&#x2F;bill-c-2...</a><p><a href="https:&#x2F;&#x2F;windscribe.com&#x2F;blog&#x2F;windscribe-is-leaving-canada&#x2F;" rel="nofollow">https:&#x2F;&#x2F;windscribe.com&#x2F;blog&#x2F;windscribe-is-leaving-canada&#x2F;</a> </br>
+</p>
+
 <li>
-    <a href=https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ target="_blank">
-        Micron and Apple expand partnership with American-made memory |
+    <a href=https://annas-archive.gl/ target="_blank">
+        The end of Anna's Archive |
     </a>
-    By: frizlab
+    By: jarboot
+</li>
+
+<p>
+Text: My prompt &quot;Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.&quot;<p>it flagged due to &quot;Frontier AI&quot; and sent me to opus5 </br>
+</p>
+
+<li>
+    <a href=https://www.ownyourphone.org/ target="_blank">
+        Own Your Phone |
+    </a>
+    By: todsacerdoti
 </li>
 
 <li>
-    <a href=https://arxiv.org/abs/2612.23815 target="_blank">
-        Decoupling the Unix Dynamic Linker from the C Library |
+    <a href=https://community.wolfram.com/t/2027-is-prime-year/28811 target="_blank">
+        2027 is prime year |
     </a>
-    By: mfrw
-</li>
-
-<li>
-    <a href=https://blog.ui.com/article/introducing-unifi-remote target="_blank">
-        Ubiquiti Introduces UniFi Remote and Hardware KVM |
-    </a>
-    By: reimertz
-</li>
-
-<li>
-    <a href=https://github.com/saadkamal/opensky target="_blank">
-        Opensky – The best open-source alternative to OpenAI Skydive |
-    </a>
-    By: alfanick
-</li>
-
-<li>
-    <a href=https://cloud-lab-lovis.vercel.app target="_blank">
-        Volumetric clouds in WebGL 2, rendered in real time in the browser |
-    </a>
-    By: Ericuka
+    By: antononcube
 </li>
 </ol>
