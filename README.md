@@ -42,34 +42,48 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Thu 17 Dec 2026</h4>
+<h4>Check the latest news from: Fri 18 Dec 2026</h4>
 <ol>
-<p>
-Text: According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.<p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.<p>The bill was opposed by all opposing parties in Canada’s legislature.<p><a href="https:&#x2F;&#x2F;ccla.org&#x2F;take-action&#x2F;civil-liberties-alerts&#x2F;bill-c-22-lawful-access-threatens-your-privacy-and-security&#x2F;" rel="nofollow">https:&#x2F;&#x2F;ccla.org&#x2F;take-action&#x2F;civil-liberties-alerts&#x2F;bill-c-2...</a><p><a href="https:&#x2F;&#x2F;windscribe.com&#x2F;blog&#x2F;windscribe-is-leaving-canada&#x2F;" rel="nofollow">https:&#x2F;&#x2F;windscribe.com&#x2F;blog&#x2F;windscribe-is-leaving-canada&#x2F;</a> </br>
-</p>
-
 <li>
-    <a href=https://annas-archive.gl/ target="_blank">
-        The end of Anna's Archive |
+    <a href=https://meet.hn target="_blank">
+        The Hacker News community in your city |
     </a>
-    By: jarboot
+    By: so-cal-schemer
 </li>
 
 <p>
-Text: My prompt &quot;Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.&quot;<p>it flagged due to &quot;Frontier AI&quot; and sent me to opus5 </br>
+Text: Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href="https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125</a> - Sept 2024 (372 comments) </br>
 </p>
 
 <li>
-    <a href=https://www.ownyourphone.org/ target="_blank">
-        Own Your Phone |
+    <a href=https://github.com/jonathanmuller/NoModem target="_blank">
+        NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card |
     </a>
-    By: todsacerdoti
+    By: goodburb
 </li>
 
 <li>
-    <a href=https://community.wolfram.com/t/2027-is-prime-year/28811 target="_blank">
-        2027 is prime year |
+    <a href=https://hamel.dev/blog/posts/benchmarks/ target="_blank">
+        Lies, Damned Lies, and AI Benchmarks |
     </a>
-    By: antononcube
+    By: matt_d
 </li>
+
+<li>
+    <a href=https://mistral.ai/news/mistral-5/ target="_blank">
+        Mistral 5 Nano and Flash |
+    </a>
+    By: terramex
+</li>
+
+<li>
+    <a href=https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake target="_blank">
+        Bill C-22's passage is a generational mistake |
+    </a>
+    By: laurex
+</li>
+
+<p>
+Text: See also <a href="https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about&#x2F;" rel="nofollow">https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-s...</a><p>Related ongoing threads:<p><i>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</i> - <a href="https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50927980">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50927980</a><p><i>Windscribe Is Leaving Canada</i> - <a href="https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50926931">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50926931</a> </br>
+</p>
 </ol>
