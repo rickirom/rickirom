@@ -42,48 +42,44 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Fri 18 Dec 2026</h4>
+<h4>Check the latest news from: Sat 19 Dec 2026</h4>
 <ol>
 <li>
-    <a href=https://meet.hn target="_blank">
-        The Hacker News community in your city |
+    <a href=https://project-elyx.github.io/ATor/ target="_blank">
+        Anna's Archive Torrent Swarm Triage |
     </a>
-    By: so-cal-schemer
+    By: rendx
+</li>
+
+<li>
+    <a href=https://dev.meta.ai/models/muse-glimmer target="_blank">
+        Muse Glimmer 1.5 |
+    </a>
+    By: giancarlostoro
 </li>
 
 <p>
-Text: Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href="https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125</a> - Sept 2024 (372 comments) </br>
+Text: <a href="https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B" rel="nofollow">https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B</a> </br>
 </p>
 
 <li>
-    <a href=https://github.com/jonathanmuller/NoModem target="_blank">
-        NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card |
+    <a href=https://weirdware.io/aurora/cyberpunk-performance.html target="_blank">
+        Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook |
     </a>
-    By: goodburb
+    By: cwaffles
 </li>
 
 <li>
-    <a href=https://hamel.dev/blog/posts/benchmarks/ target="_blank">
-        Lies, Damned Lies, and AI Benchmarks |
+    <a href=https://mylesmarino.com/posts/ibm target="_blank">
+        The Missing IBM Slides |
     </a>
-    By: matt_d
+    By: tjwds
 </li>
 
 <li>
-    <a href=https://mistral.ai/news/mistral-5/ target="_blank">
-        Mistral 5 Nano and Flash |
+    <a href=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ target="_blank">
+        Gemini Helium |
     </a>
-    By: terramex
+    By: _hmj
 </li>
-
-<li>
-    <a href=https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake target="_blank">
-        Bill C-22's passage is a generational mistake |
-    </a>
-    By: laurex
-</li>
-
-<p>
-Text: See also <a href="https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about&#x2F;" rel="nofollow">https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-s...</a><p>Related ongoing threads:<p><i>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</i> - <a href="https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50927980">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50927980</a><p><i>Windscribe Is Leaving Canada</i> - <a href="https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50926931">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50926931</a> </br>
-</p>
 </ol>
