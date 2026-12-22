@@ -42,40 +42,34 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Mon 21 Dec 2026</h4>
+<h4>Check the latest news from: Tue 22 Dec 2026</h4>
 <ol>
 <li>
-    <a href=https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ target="_blank">
-        Working on Servo and improving the web platform for everyone |
+    <a href=https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 target="_blank">
+        Claude won't finish an XSS audit on my own website without “Defense Access” |
     </a>
-    By: robin_reala
+    By: hoodied
 </li>
 
 <li>
-    <a href=https://twitter.com/arthurmensch/status/2134902728568774739 target="_blank">
-        To Anthropic: "Not a great way for paying back what you learned from others" |
+    <a href=https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 target="_blank">
+        "I can't give you that tokenizer" |
     </a>
-    By: matthieu_bl
+    By: ubutler
 </li>
 
-<li>
-    <a href=https://buttondown.com/hillelwayne/archive/formal-methods-theater/ target="_blank">
-        Formal Methods Theater |
-    </a>
-    By: jgrodziski
-</li>
+<p>
+Text: Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. </br>
+</p>
 
 <li>
-    <a href=https://actionmeshv2.rsabathier.com/ target="_blank">
-        ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation |
+    <a href=https://mutable.cc/blog/deepseek-is-crushing-anthropic/ target="_blank">
+        DeepSeek prices may be causing Anthropic to influence government regulations |
     </a>
-    By: lnyan
+    By: 0xbadcafebee
 </li>
 
-<li>
-    <a href=https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens target="_blank">
-        Japan's smartphone act at one year: app fees fall, 4% switched browser or search |
-    </a>
-    By: tomclancy
-</li>
+<p>
+Text: For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?<p>Thanks! </br>
+</p>
 </ol>
