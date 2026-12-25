@@ -42,40 +42,44 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Thu 24 Dec 2026</h4>
+<h4>Check the latest news from: Fri 25 Dec 2026</h4>
 <ol>
 <li>
-    <a href=https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda target="_blank">
-        Jensen Huang says Nvidia will now be a frontier AI model company |
+    <a href=https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight target="_blank">
+        Open-source AI backers are organizing for a Washington fight |
     </a>
-    By: theanonymousone
+    By: jorispeeters
 </li>
 
 <li>
-    <a href=https://www.fermionresearch.com/research/neutrino-2/ target="_blank">
-        Neutrino-2: Frontier 26B Reasoning in 4.8 GB |
+    <a href=https://twitter.com/wufang40615703/status/2136311263143874671 target="_blank">
+        Opus had silently removed full protein sequences from our mutation SFT data |
     </a>
-    By: thrtythreeforty
+    By: pr337h4m
 </li>
 
 <li>
-    <a href=https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct target="_blank">
-        Judge Bans Meta Glasses Effective Immediately |
+    <a href=https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0 target="_blank">
+        Getting Started with Open Models |
     </a>
-    By: Vinnl
+    By: abalashov
+</li>
+
+<p>
+Text: Author here. This is a tidied-up GiST of a comment thread on another article: <a href="https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354</a><p>I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;. I&#x27;m just trying to get the word out for folks who have heard of open models but haven&#x27;t taken the leap, and, with the Anthropic news of late, it seemed a good a time as any for this write-up.<p>Suggestions for improvements or clarifications welcome and encouraged. </br>
+</p>
+
+<li>
+    <a href=https://nithinbekal.com/posts/ruby-4-1/ target="_blank">
+        What's New in Ruby 4.1 |
+    </a>
+    By: nithinbekal
 </li>
 
 <li>
-    <a href=https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 target="_blank">
-        Meta Glasses Banned in the Netherlands |
+    <a href=https://www.openwall.com/lists/oss-security/2026/12/24/12 target="_blank">
+        Backdoor in upstream anacron since Dec 2025 |
     </a>
-    By: dkams
-</li>
-
-<li>
-    <a href=https://mackgrenfell.com/berlin-wall target="_blank">
-        Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti |
-    </a>
-    By: mektrik
+    By: amlweems
 </li>
 </ol>
