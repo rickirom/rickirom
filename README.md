@@ -42,44 +42,41 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Fri 25 Dec 2026</h4>
+<h4>Check the latest news from: Sat 26 Dec 2026</h4>
 <ol>
 <li>
-    <a href=https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight target="_blank">
-        Open-source AI backers are organizing for a Washington fight |
+    <a href=https://freenet.org/about/news/freenet-1-0/ target="_blank">
+        Freenet 1.0 |
     </a>
-    By: jorispeeters
+    By: theanonymousone
 </li>
 
 <li>
-    <a href=https://twitter.com/wufang40615703/status/2136311263143874671 target="_blank">
-        Opus had silently removed full protein sequences from our mutation SFT data |
+    <a href=https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 target="_blank">
+        Happy Eyeballs v3 in Firefox |
     </a>
-    By: pr337h4m
+    By: doodlesdev
 </li>
 
 <li>
-    <a href=https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0 target="_blank">
-        Getting Started with Open Models |
+    <a href=https://github.com/MaxGramser/homeassistant_espscreen target="_blank">
+        Show HN: Touch screens for Home Assistant – esphome / lvgl |
     </a>
-    By: abalashov
+    By: tuct
 </li>
 
 <p>
-Text: Author here. This is a tidied-up GiST of a comment thread on another article: <a href="https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354</a><p>I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one&#x27;s &quot;brand&quot;. I&#x27;m just trying to get the word out for folks who have heard of open models but haven&#x27;t taken the leap, and, with the Anthropic news of late, it seemed a good a time as any for this write-up.<p>Suggestions for improvements or clarifications welcome and encouraged. </br>
+Text: Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!<p>Would anyone recommend another solution? </br>
+</p>
+
+<p>
+Text: Other book threads lean heavily, almost exclusively, towards non-fiction. However I&#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?<p>As for myself, I&#x27;ve finally read A Tale of Two Cities, by Charles Dickens.<p>The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It&#x27;s the first thriller&#x2F;crime series I&#x27;ve read in a long time and it made me want to read more of this sort of stories.<p>I attempted James Joyce&#x27;s Ulysses for the third time and at this point I&#x27;m ready to accept that it&#x27;s not for me.<p>The last book I&#x27;ve read this year that I&#x27;d recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would. </br>
 </p>
 
 <li>
-    <a href=https://nithinbekal.com/posts/ruby-4-1/ target="_blank">
-        What's New in Ruby 4.1 |
+    <a href=https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era target="_blank">
+        End of an Era |
     </a>
-    By: nithinbekal
-</li>
-
-<li>
-    <a href=https://www.openwall.com/lists/oss-security/2026/12/24/12 target="_blank">
-        Backdoor in upstream anacron since Dec 2025 |
-    </a>
-    By: amlweems
+    By: czottmann
 </li>
 </ol>
