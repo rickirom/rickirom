@@ -42,41 +42,40 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Sat 26 Dec 2026</h4>
+<h4>Check the latest news from: Sun 27 Dec 2026</h4>
 <ol>
 <li>
-    <a href=https://freenet.org/about/news/freenet-1-0/ target="_blank">
-        Freenet 1.0 |
+    <a href=https://eprint.iacr.org/2026/3595 target="_blank">
+        New Collision Attacks on SHA-512 (37- and 38-step practical collisions) |
     </a>
-    By: theanonymousone
+    By: quantumauditlab
 </li>
 
 <li>
-    <a href=https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 target="_blank">
-        Happy Eyeballs v3 in Firefox |
+    <a href=https://asahilinux.org/2026/12/progress-report-7-4/ target="_blank">
+        Asahi Linux Progress Linux 7.4 |
     </a>
-    By: doodlesdev
+    By: hjun1052
 </li>
 
 <li>
-    <a href=https://github.com/MaxGramser/homeassistant_espscreen target="_blank">
-        Show HN: Touch screens for Home Assistant – esphome / lvgl |
+    <a href=https://jbkempf.com/blog/2026/dav1d-1.6.0/ target="_blank">
+        Dav1d 1.6.0 Concorde |
     </a>
-    By: tuct
+    By: ksec
 </li>
 
-<p>
-Text: Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!<p>Would anyone recommend another solution? </br>
-</p>
-
-<p>
-Text: Other book threads lean heavily, almost exclusively, towards non-fiction. However I&#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?<p>As for myself, I&#x27;ve finally read A Tale of Two Cities, by Charles Dickens.<p>The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It&#x27;s the first thriller&#x2F;crime series I&#x27;ve read in a long time and it made me want to read more of this sort of stories.<p>I attempted James Joyce&#x27;s Ulysses for the third time and at this point I&#x27;m ready to accept that it&#x27;s not for me.<p>The last book I&#x27;ve read this year that I&#x27;d recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would. </br>
-</p>
+<li>
+    <a href=https://epoch.ai/data-insights/laptop-open-models-eci-gap target="_blank">
+        Frontier AI arrives in laptop-sized open models approximately 11 months later |
+    </a>
+    By: ksec
+</li>
 
 <li>
-    <a href=https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era target="_blank">
-        End of an Era |
+    <a href=https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ target="_blank">
+        Filling arbitrary shapes with non-overlapping procedural floral patterns |
     </a>
-    By: czottmann
+    By: ndr
 </li>
 </ol>
