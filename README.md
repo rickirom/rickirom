@@ -42,40 +42,36 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Tue 29 Dec 2026</h4>
+<h4>Check the latest news from: Wed 30 Dec 2026</h4>
 <ol>
+<p>
+Text: I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.<p>Before you can even see a question, the app blocks you from continuing unless you grant:<p>- Screen Recording
+- Accessibility
+- Full Disk Access<p>On macOS, Full Disk Access isn&#x27;t a narrow &quot;check system security settings&quot; toggle it&#x27;s a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank&#x27;s own &quot;Desktop App Mode&quot; knowledge base article (updated Dec 22, 2026) lists webcam, display checks, and screen sharing, without mentioning Full Disk Access or Accessibility at all.<p>I&#x27;m in a position where I can walk away from the process, so I did. My bigger concern is candidates who actually need the job and don&#x27;t have much leverage to say no.<p>Link to their doc: https:&#x2F;&#x2F;support.hackerrank.com&#x2F;articles&#x2F;5973590014-hackerrank-desktop-app-mode<p>How are people handling this? Separate macOS user account, burner machine, or just declining? </br>
+</p>
+
 <li>
-    <a href=https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html target="_blank">
-        Sony updates PlayStation privacy policy with AI rules users can't opt out of |
+    <a href=https://www.adriankrebs.ch/blog/holiday-shutdowns/ target="_blank">
+        Show HN: Websites that closed for the holidays for security reasons |
     </a>
-    By: g0xA52A2A
+    By: hubraumhugo
 </li>
 
 <li>
-    <a href=https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html target="_blank">
-        Those times the US military tried to shoot down the planet Venus |
+    <a href=https://wakefield.co/research/glibc-local-privilege-escalation target="_blank">
+        A 26-year-old glibc bug that gives you root without a password |
     </a>
-    By: vincengomes
+    By: MrFinch
 </li>
 
 <li>
-    <a href=https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude target="_blank">
-        Removing a fraud prevention test from Claude |
+    <a href=https://arxiv.org/abs/2612.42643 target="_blank">
+        A fast, formally verified, and trustworthy Wasm compiler |
     </a>
-    By: matthieu_bl
+    By: matt_d
 </li>
 
-<li>
-    <a href=https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner target="_blank">
-        Anthropic removes Claude feature that silently scanned your devices |
-    </a>
-    By: frabjoused
-</li>
-
-<li>
-    <a href=https://openuncensored.com target="_blank">
-        OpenRouter for Uncensored Models |
-    </a>
-    By: mmh0000
-</li>
+<p>
+Text: For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations<p>Any other books like this where it’s information dense but short and not just a textbook?<p>To put it like karpathy, a high “eurekas per second” </br>
+</p>
 </ol>
