@@ -42,36 +42,41 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Wed 30 Dec 2026</h4>
+<h4>Check the latest news from: Thu 31 Dec 2026</h4>
 <ol>
-<p>
-Text: I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.<p>Before you can even see a question, the app blocks you from continuing unless you grant:<p>- Screen Recording
-- Accessibility
-- Full Disk Access<p>On macOS, Full Disk Access isn&#x27;t a narrow &quot;check system security settings&quot; toggle it&#x27;s a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank&#x27;s own &quot;Desktop App Mode&quot; knowledge base article (updated Dec 22, 2026) lists webcam, display checks, and screen sharing, without mentioning Full Disk Access or Accessibility at all.<p>I&#x27;m in a position where I can walk away from the process, so I did. My bigger concern is candidates who actually need the job and don&#x27;t have much leverage to say no.<p>Link to their doc: https:&#x2F;&#x2F;support.hackerrank.com&#x2F;articles&#x2F;5973590014-hackerrank-desktop-app-mode<p>How are people handling this? Separate macOS user account, burner machine, or just declining? </br>
-</p>
-
 <li>
-    <a href=https://www.adriankrebs.ch/blog/holiday-shutdowns/ target="_blank">
-        Show HN: Websites that closed for the holidays for security reasons |
+    <a href=https://github.com/DavidBellamy/claude-sift-beacon-evidence target="_blank">
+        Claude Sift Beacon Evidence |
     </a>
-    By: hubraumhugo
-</li>
-
-<li>
-    <a href=https://wakefield.co/research/glibc-local-privilege-escalation target="_blank">
-        A 26-year-old glibc bug that gives you root without a password |
-    </a>
-    By: MrFinch
-</li>
-
-<li>
-    <a href=https://arxiv.org/abs/2612.42643 target="_blank">
-        A fast, formally verified, and trustworthy Wasm compiler |
-    </a>
-    By: matt_d
+    By: jacquesm
 </li>
 
 <p>
-Text: For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations<p>Any other books like this where it’s information dense but short and not just a textbook?<p>To put it like karpathy, a high “eurekas per second” </br>
+Text: from sympy import nextprime<p>print(nextprime(2017)) </br>
 </p>
+
+<li>
+    <a href=https://f-droid.org/packages/org.chromium.chrome.fdroid/ target="_blank">
+        Chromium, The open-source web browser Google Chrome is built from, is in F-Droid |
+    </a>
+    By: _ZeD_
+</li>
+
+<li>
+    <a href=https://csrc.nist.gov/projects/crypto-transitions target="_blank">
+        Cryptographic Algorithm Transitions |
+    </a>
+    By: jacobedawson
+</li>
+
+<p>
+Text: <a href="https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;finance&#x2F;after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30&#x2F;" rel="nofollow">https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;finance&#x2F;after-weeks-specula...</a> </br>
+</p>
+
+<li>
+    <a href=https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite target="_blank">
+        Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate |
+    </a>
+    By: vrganj
+</li>
 </ol>
