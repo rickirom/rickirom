@@ -42,41 +42,40 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Thu 31 Dec 2026</h4>
+<h4>Check the latest news from: Fri 01 Jan 2027</h4>
 <ol>
 <li>
-    <a href=https://github.com/DavidBellamy/claude-sift-beacon-evidence target="_blank">
-        Claude Sift Beacon Evidence |
+    <a href=https://github.com/openai/codex/issues/71902 target="_blank">
+        Codex Desktop sends raw Git diffs to analytics with analytics disabled |
     </a>
-    By: jacquesm
-</li>
-
-<p>
-Text: from sympy import nextprime<p>print(nextprime(2017)) </br>
-</p>
-
-<li>
-    <a href=https://f-droid.org/packages/org.chromium.chrome.fdroid/ target="_blank">
-        Chromium, The open-source web browser Google Chrome is built from, is in F-Droid |
-    </a>
-    By: _ZeD_
+    By: aiunpacks
 </li>
 
 <li>
-    <a href=https://csrc.nist.gov/projects/crypto-transitions target="_blank">
-        Cryptographic Algorithm Transitions |
+    <a href=https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ target="_blank">
+        localhost has automatic subdomains |
     </a>
-    By: jacobedawson
+    By: michalc
 </li>
 
-<p>
-Text: <a href="https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;finance&#x2F;after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30&#x2F;" rel="nofollow">https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;finance&#x2F;after-weeks-specula...</a> </br>
-</p>
+<li>
+    <a href=https://thelastshelf.org/ target="_blank">
+        The Last Shelf – A Project to Decentralize Anna's Archive |
+    </a>
+    By: rzk
+</li>
 
 <li>
-    <a href=https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite target="_blank">
-        Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate |
+    <a href=https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home target="_blank">
+        A toy phone sold on Amazon had a hidden program in it to check in and send texts |
     </a>
-    By: vrganj
+    By: felineflock
+</li>
+
+<li>
+    <a href=https://www.os2museum.com/wp/how-not-to-release-historic-source-code/ target="_blank">
+        How not to release historic source code |
+    </a>
+    By: michalpleban
 </li>
 </ol>
