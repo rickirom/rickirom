@@ -42,40 +42,41 @@ Projects...
 <h2>Today's top <a href='https://news.ycombinator.com/' target="_blank">Hacker News</a></h2>
 How does this work? -> <a href='./AUTOMATIC.md'>here 💡</a>
 
-<h4>Check the latest news from: Fri 01 Jan 2027</h4>
+<h4>Check the latest news from: Sat 02 Jan 2027</h4>
 <ol>
 <li>
-    <a href=https://github.com/openai/codex/issues/71902 target="_blank">
-        Codex Desktop sends raw Git diffs to analytics with analytics disabled |
+    <a href=https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html target="_blank">
+        Stewart Brand has died |
     </a>
-    By: aiunpacks
+    By: loganfrederick
+</li>
+
+<p>
+Text: <a href="https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-brand-dead.html" rel="nofollow">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-bra...</a>, <a href="https:&#x2F;&#x2F;archive.ph&#x2F;U14RQ" rel="nofollow">https:&#x2F;&#x2F;archive.ph&#x2F;U14RQ</a><p><a href="http:&#x2F;&#x2F;oldvcr.blogspot.com&#x2F;2027&#x2F;01&#x2F;stewart-brand-has-died.html" rel="nofollow">http:&#x2F;&#x2F;oldvcr.blogspot.com&#x2F;2027&#x2F;01&#x2F;stewart-brand-has-died.ht...</a> </br>
+</p>
+
+<li>
+    <a href=https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 target="_blank">
+        Blood language: More sweat and tears than proper benchmarking |
+    </a>
+    By: ai_critic
 </li>
 
 <li>
-    <a href=https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ target="_blank">
-        localhost has automatic subdomains |
+    <a href=https://font.subf.dev/?v=8 target="_blank">
+        Maple Mono 8: open-source rounded monospace font with variable weight |
     </a>
-    By: michalc
+    By: gpessia
 </li>
 
-<li>
-    <a href=https://thelastshelf.org/ target="_blank">
-        The Last Shelf – A Project to Decentralize Anna's Archive |
-    </a>
-    By: rzk
-</li>
+<p>
+Text: If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic&#x27;s recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.<p>Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there&#x27;s talk of banning open weight models and then there&#x27;s the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.<p>With all of that in mind, what tools and models are you using to avoid vendor lock in? </br>
+</p>
 
 <li>
-    <a href=https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home target="_blank">
-        A toy phone sold on Amazon had a hidden program in it to check in and send texts |
+    <a href=https://ghost.hack.build target="_blank">
+        StarCraft Ghost Full Game Restored (Mostly) |
     </a>
-    By: felineflock
-</li>
-
-<li>
-    <a href=https://www.os2museum.com/wp/how-not-to-release-historic-source-code/ target="_blank">
-        How not to release historic source code |
-    </a>
-    By: michalpleban
+    By: virgilvox
 </li>
 </ol>
